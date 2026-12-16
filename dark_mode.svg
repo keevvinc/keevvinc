@@ -458,6 +458,8 @@ text,tspan{white-space:pre}
 <rect class="cell" style="animation-delay:3.594s" x="907" y="630" width="13" height="13" rx="3" fill="#1b2129"></rect>
 <rect class="cell" style="animation-delay:3.544s" x="923" y="534" width="13" height="13" rx="3" fill="#1b2129"></rect>
 <rect class="cell" style="animation-delay:3.556s" x="923" y="550" width="13" height="13" rx="3" fill="#1b2129"></rect>
+<rect class="cell" style="animation-delay:3.568s" x="923" y="566" width="13" height="13" rx="3" fill="#1b2129"></rect>
+<rect class="cell" style="animation-delay:3.580s" x="923" y="582" width="13" height="13" rx="3" fill="#1b2129"></rect>
 <g class="in" style="animation-delay:3.6s"><text x="817" y="674" text-anchor="end" font-size="13" fill="#7d8590">less</text>
 <rect x="825" y="663" width="13" height="13" rx="3" fill="#1b2129"/>
 <rect x="841" y="663" width="13" height="13" rx="3" fill="#4a1f12"/>
@@ -465,5 +467,5 @@ text,tspan{white-space:pre}
 <rect x="873" y="663" width="13" height="13" rx="3" fill="#e2581d"/>
 <rect x="889" y="663" width="13" height="13" rx="3" fill="#ffa040"/>
 <text x="909" y="674" font-size="13" fill="#7d8590">more</text></g>
-<text class="in" style="animation-delay:3.6s" x="972" y="698" text-anchor="end" font-size="12" fill="#7d8590" opacity="0.7">updated 2026-12-14</text>
+<text class="in" style="animation-delay:3.6s" x="972" y="698" text-anchor="end" font-size="12" fill="#7d8590" opacity="0.7">updated 2026-12-16</text>
 </svg>
